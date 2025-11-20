@@ -22,3 +22,5 @@ func main() {
 	var x Child
 	x.Print()
 }
+
+// Выедет только "child", для вывода "parent" необходимо явно обратиться к встроенному полю x.Parent.Print()
